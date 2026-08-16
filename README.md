@@ -226,29 +226,6 @@ The project uses the packages listed in `requirements.txt`, including:
 - speedtest-cli
 - psutil
 
-## Security
-
-Before publishing to GitHub, make sure the repository does **not** contain:
-
-```text
-.env
-*.session
-*.session-journal
-venv/
-.venv/
-__pycache__/
-*.pyc
-```
-
-Also make sure real:
-
-- Telegram API ID
-- Telegram API Hash
-- String Session
-- AI/API keys
-
-are not committed to the repository.
-
 ## Disclaimer
 
 This project is provided for educational and personal-use purposes.
