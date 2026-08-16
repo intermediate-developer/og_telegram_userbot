@@ -234,6 +234,6 @@ Use it responsibly and comply with Telegram's Terms of Service and applicable la
 
 ## Author
 
-**Ishan**
+**Shanu**
 
 If you find the project useful, consider giving the repository a ⭐.
