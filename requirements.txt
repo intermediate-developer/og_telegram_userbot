@@ -1,0 +1,8 @@
+pyrogram
+pytz
+tgcrypto
+yt-dlp
+git+https://github.com/pytgcalls/pytgcalls@master
+speedtest-cli
+psutil
+
