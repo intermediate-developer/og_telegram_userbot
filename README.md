@@ -237,3 +237,8 @@ Use it responsibly and comply with Telegram's Terms of Service and applicable la
 **Shanu**
 
 If you find the project useful, consider giving the repository a ⭐.
+
+## License
+
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
