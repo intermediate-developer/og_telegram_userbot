@@ -4,6 +4,7 @@ from bot import client
 import random
 import re
 
+
 # 🔥 Full Roast Database
 ROASTS = list(set([
     "Tere jaise logon ke liye toh mirror bhi 'Error 404: Face Not Found' bolta hai.",
