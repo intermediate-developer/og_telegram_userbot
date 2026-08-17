@@ -1,5 +1,3 @@
-# bonus.py
-
 from telethon import events
 from bot import client
 import requests
@@ -159,3 +157,4 @@ async def define_cmd(event):
 
     except Exception as e:
         await event.reply(f"⚠️ Error:\n`{str(e)}`")
+
